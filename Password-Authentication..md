@@ -1,4 +1,4 @@
-The general password can be easily changed using any coding language!
+The general password can be easily changed using any coding editor!
 Please note that User authentication is currently in developement and not available.
 
 At: if(q.password == "Password") in index.js, change password to any password you'd like. 
